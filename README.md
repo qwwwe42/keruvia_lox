@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/qwwwe42/keruvia_lox/releases/latest"><img src="assets/download.png" width="312" alt="Скачать для Windows"></a>
+<a href="https://github.com/qwwwe42/keruvia_lox/releases/latest/download/Keruvia-setup.exe"><img src="assets/download.png" width="312" alt="Скачать для Windows"></a>
 <br>
-<sub>Первый выпуск готовится. Пока его нет, страница выпусков пустая.</sub>
+<sub>Последняя версия, около 80 МБ. <a href="https://github.com/qwwwe42/keruvia_lox/releases">Что нового и прошлые версии</a></sub>
 </p>
 
 Keruvia запускает Minecraft и собирает друзей в одном лобби.
